@@ -19,8 +19,8 @@ const ONE_DAY_MS = ONE_HOUR_MS * 24;
 
 const LOCALES = {
   ru: {
-    pageTitle: "Хусрав и Омина | Свадебное приглашение",
-    metaDescription: "Свадебное приглашение Хусрав и Омина на 28 июня 2026 года.",
+    pageTitle: "Хусрав и Оиша | Свадебное приглашение",
+    metaDescription: "Свадебное приглашение Хусрав и Оиша на 28 июня 2026 года.",
     ariaIntro: "Конверт с приглашением",
     ariaEnvelope: "Запечатанный бумажный конверт",
     ariaWeddingDate: "Дата свадьбы",
@@ -32,9 +32,9 @@ const LOCALES = {
     envelopeTopNote:
       "<span class=\"flap-note-top\">ВЫ</span><span class=\"flap-note-middle\">ПРИГЛАШЕНЫ</span><span class=\"flap-note-script\">на свадьбу</span>",
     withLove: "с любовью,",
-    signatureNames: "Хусрав\u00a0и\u00a0Омина",
+    signatureNames: "Хусрав\u00a0и\u00a0Оиша",
     ornamentNames:
-      "<span class=\"ornament-name-line\">Хусрав</span><span class=\"ornament-name-amp\">и</span><span class=\"ornament-name-line\">Омина</span>",
+      "<span class=\"ornament-name-line\">Хусрав</span><span class=\"ornament-name-amp\">и</span><span class=\"ornament-name-line\">Оиша</span>",
     ornamentMessage: "Спешим сообщить<br />радостную новость:<br />мы женимся!",
     ornamentDay: "31",
     ornamentMonth: "05",
@@ -70,8 +70,8 @@ const LOCALES = {
     musicPauseLabel: "Остановить музыку",
   },
   tj: {
-  pageTitle: "Хусрав ва Омина | Таклифномаи тӯй",
-  metaDescription: "Таклифномаи тӯйи Хусрав ва Омина барои 28 июни соли 2026.",
+  pageTitle: "Хусрав ва Оиша | Таклифномаи тӯй",
+  metaDescription: "Таклифномаи тӯйи Хусрав ва Оиша барои 28 июни соли 2026.",
   ariaIntro: "Лифофаи таклифнома",
   ariaEnvelope: "Лифофаи коғазии муҳрдор",
   ariaWeddingDate: "Санаи тӯй",
@@ -83,9 +83,9 @@ const LOCALES = {
   envelopeTopNote:
     "<span class=\"flap-note-top\">ШУМО</span><span class=\"flap-note-middle\">БА ТӮЙИ МО</span><span class=\"flap-note-script\">даъват шудаед</span>",
   withLove: "бо муҳаббат,",
-  signatureNames: "Хусрав\u00a0ва\u00a0Омина",
+  signatureNames: "Хусрав\u00a0ва\u00a0Оиша",
   ornamentNames:
-    "<span class=\"ornament-name-line\">Хусрав</span><span class=\"ornament-name-amp\">ва</span><span class=\"ornament-name-line\">Омина</span>",
+    "<span class=\"ornament-name-line\">Хусрав</span><span class=\"ornament-name-amp\">ва</span><span class=\"ornament-name-line\">Оиша</span>",
   ornamentMessage: "Бо хушнудӣ хабар медиҳем,<br />ки мо оиладор<br />мешавем!",
   ornamentDay: "28",
   ornamentMonth: "06",
