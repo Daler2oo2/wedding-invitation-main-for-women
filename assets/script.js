@@ -7,7 +7,7 @@ const languageButtons = document.querySelectorAll(".language-option");
 const musicToggleBtn = document.getElementById("musicToggleBtn");
 const backgroundMusic = document.getElementById("backgroundMusic");
 
-const targetWeddingDate = new Date("2026-06-28T17:00:00+05:00").getTime();
+const targetWeddingDate = new Date("2026-06-28T19:00:00+05:00").getTime();
 const OPENING_DURATION_MS = 1000;
 const DEFAULT_LANGUAGE = "ru";
 const LANGUAGE_STORAGE_KEY = "weddingInvitationLanguage";
