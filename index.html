@@ -1,0 +1,277 @@
+
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Свадебное приглашение Хусрав и Омина на 28 июня 2026 года."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="To'y taklifnomasi" />
+    <meta property="og:locale" content="ru_RU" />
+    <meta property="og:title" content="Хусрав и Омина | Свадебное приглашение" />
+    <meta
+      property="og:description"
+      content="Свадебное приглашение Хусрав и Омина на 28 июня 2026 года."
+    />
+    <meta property="og:image" content="/assets/preview.png" />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:width" content="1536" />
+    <meta property="og:image:height" content="1024" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Хусрав и Омина | Свадебное приглашение" />
+    <meta
+      name="twitter:description"
+      content="Свадебное приглашение Хусрав и Омина на 28 июня 2026 года."
+    />
+    <meta name="twitter:image" content="/assets/preview.png" />
+    <title>Хусрав и Омина | Свадебное приглашение</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Corinthia:wght@400;700&family=Great+Vibes&family=IBM+Plex+Sans:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="assets/styles.css" />
+  </head>
+  <body>
+    <nav class="language-switcher" data-i18n-attr="aria-label:languageSwitcher" aria-label="Выбор языка">
+      <button
+        class="language-option is-active"
+        type="button"
+        data-language="ru"
+        data-i18n-attr="aria-label:languageRuLabel;title:languageRuLabel"
+        aria-label="Русский"
+        aria-pressed="true"
+      >
+        RU
+      </button>
+      <button
+        class="language-option"
+        type="button"
+        data-language="tj"
+        data-i18n-attr="aria-label:languageTjLabel;title:languageTjLabel"
+        aria-label="Точики"
+        aria-pressed="false"
+      >
+        TJ
+      </button>
+    </nav>
+
+    <button
+      class="music-toggle"
+      id="musicToggleBtn"
+      type="button"
+      aria-label="Включить музыку"
+      aria-pressed="false"
+      title="Включить музыку"
+    >
+      <img class="music-icon-image" src="assets/musicIcon.png" alt="" aria-hidden="true" />
+    </button>
+
+    <section
+      class="intro"
+      id="intro"
+      aria-label="Конверт с приглашением"
+      data-i18n-attr="aria-label:ariaIntro"
+    >
+      <div
+        class="envelope-stage"
+        id="envelope"
+        role="img"
+        aria-label="Запечатанный бумажный конверт"
+        data-i18n-attr="aria-label:ariaEnvelope"
+      >
+        <div class="flap flap-top">
+          <p class="flap-note" data-i18n-html="envelopeTopNote">
+            <span class="flap-note-top">ВЫ</span><span class="flap-note-middle">ПРИГЛАШЕНЫ</span><span class="flap-note-script">на свадьбу</span>
+          </p>
+        </div>
+        <div class="flap flap-left"></div>
+        <div class="flap flap-right"></div>
+        <div class="flap flap-bottom">
+          <p class="flap-signature">
+            <span data-i18n="withLove">с любовью,</span><br />
+            <strong data-i18n="signatureNames">Хусрав&nbsp;и&nbsp;Омина</strong>
+          </p>
+        </div>
+
+        <button
+          class="seal-button"
+          id="openInviteBtn"
+          type="button"
+          aria-expanded="false"
+        >
+          <span data-i18n-html="openHere">нажмите</span>
+        </button>
+
+      </div>
+    </section>
+
+    <main class="invitation" id="invitation" aria-hidden="true">
+      <section class="letter-hero reveal" id="letterHero">
+        <article
+          class="heritage-hero"
+          role="img"
+          aria-label="Традиционная страница с именами молодоженов"
+          data-i18n-attr="aria-label:ariaOrnamentHero"
+        >
+          <img
+            class="heritage-border"
+            src="assets/border-ornament.png"
+            alt=""
+            aria-hidden="true"
+          />
+          <div class="heritage-horns" aria-hidden="true">
+            <img class="heritage-horn heritage-horn--left" src="assets/musicInstrument.png" alt="" />
+            <img class="heritage-horn heritage-horn--right" src="assets/musicInstrument.png" alt="" />
+          </div>
+          <p class="ornament-names heritage-names" data-i18n-html="ornamentNames">
+            <span class="ornament-name-line">Хусрав</span><span class="ornament-name-amp">и</span><span class="ornament-name-line">Омина</span>
+          </p>
+          <img class="heritage-couple" src="assets/couple.png" alt="" aria-hidden="true" />
+        </article>
+
+        <a class="scroll-indicator scroll-indicator--hero" href="#letterCard">
+          <span class="scroll-indicator__text" data-i18n="scrollHint">Прокрутите вниз</span>
+          <span class="scroll-indicator__arrow" aria-hidden="true">↓</span>
+        </a>
+      </section>
+
+      <section class="letter-card reveal" id="letterCard">
+        <h1 class="hero-title" data-i18n-html="heroNames">
+          Дорогие&nbsp;наши<br />родные&nbsp;и&nbsp;<span class="no-break">близкие!</span>
+        </h1>
+
+        <p class="lead" data-i18n-html="lead">
+          В этот прекрасный день мы соединяем наши сердца и начинаем новую историю - историю нашей любви.<br /><br />Будем счастливы разделить радость этого особенного момента вместе с вами.<br /><br /><strong>С любовью приглашаем вас на нашу свадьбу.</strong>
+        </p>
+      </section>
+
+      <div class="details-sections has-sprigs">
+        <div class="section-sprigs" aria-hidden="true">
+          <img class="section-sprig section-sprig--top-left" src="assets/pomegranate.png" alt="" />
+          <img class="section-sprig section-sprig--mid-right" src="assets/pomegranate.png" alt="" />
+          <img class="section-sprig section-sprig--bottom-left" src="assets/flowerUzb.png" alt="" />
+        </div>
+
+        <section
+          class="calendar-section reveal"
+          aria-label="Дата свадьбы"
+          data-i18n-attr="aria-label:ariaWeddingDate"
+        >
+          <div
+            class="calendar"
+            role="img"
+            aria-label="Календарь июня 2026 с выделенным 28 июня"
+            data-i18n-attr="aria-label:ariaCalendar"
+          >
+            <div class="calendar-head">
+              <span data-i18n="calendarMonth">Июнь, 2026</span>
+            </div>
+
+            <div class="calendar-grid week-days">
+              <span data-i18n="weekdayMon">ПН</span>
+              <span data-i18n="weekdayTue">ВТ</span>
+              <span data-i18n="weekdayWed">СР</span>
+              <span data-i18n="weekdayThu">ЧТ</span>
+              <span data-i18n="weekdayFri">ПТ</span>
+              <span data-i18n="weekdaySat">СБ</span>
+              <span data-i18n="weekdaySun">ВС</span>
+            </div>
+
+            <div class="calendar-grid days">
+              <span>22</span>
+              <span>23</span>
+              <span>24</span>
+              <span>25</span>
+              <span>26</span>
+              <span>27</span>
+              <div class="heart-cell" aria-label="День свадьбы" data-i18n-attr="aria-label:ariaWeddingDay">
+                <span class="heart-day"><span>28</span></span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section
+          class="location-section reveal"
+          aria-label="Место проведения"
+          data-i18n-attr="aria-label:ariaVenueDetails"
+        >
+          <h2 class="location-title" data-i18n="locationTitle">Место проведения</h2>
+          <p class="venue-name" data-i18n="venueName">ресторан Точи Заррин</p>
+          <p class="venue-address" data-i18n="venueAddress">город Худжанд</p>
+          <div class="map-links">
+            <a
+              class="map-link"
+              href="https://yandex.uz/maps/?text=Toji%20Zarrin%20Konibodom"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <span data-i18n="mapLinkYandex">Яндекс Карты</span>
+            </a>
+            <a
+              class="map-link"
+              href="https://www.google.com/maps/search/Toji+Zarrin+Konibodom"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <span data-i18n="mapLinkGoogle">Google Maps</span>
+            </a>
+          </div>
+        </section>
+
+        <section
+          class="countdown-section reveal"
+          aria-label="Обратный отсчет"
+          data-i18n-attr="aria-label:ariaCountdown"
+        >
+          <h2 data-i18n="countdownTitle">Считаем каждое мгновение</h2>
+
+          <div class="countdown" id="countdown" role="timer" aria-live="polite">
+            <div class="time-unit">
+              <span id="days">0</span>
+              <small data-i18n="unitDays">Дней</small>
+            </div>
+            <div class="time-unit">
+              <span id="hours">0</span>
+              <small data-i18n="unitHours">Часов</small>
+            </div>
+            <div class="time-unit">
+              <span id="minutes">0</span>
+              <small data-i18n="unitMinutes">Минут</small>
+            </div>
+            <div class="time-unit">
+              <span id="seconds">0</span>
+              <small data-i18n="unitSeconds">Секунд</small>
+            </div>
+          </div>
+
+          <p class="countdown-message" id="countdownMessage" data-i18n="countdownWaiting">
+            Мы ждем вас.
+          </p>
+        </section>
+      </div>
+
+      <footer class="invite-credit">
+        by
+        <a
+          class="invite-credit-link"
+          href="https://t.me/daler2oo2"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="InviteStudio bot"
+        >
+          Daler
+        </a>
+      </footer>
+    </main>
+
+    <audio id="backgroundMusic" src="assets/uzbek music.mp3" preload="auto" loop></audio>
+
+    <script src="assets/script.js"></script>
+  </body>
+</html>
